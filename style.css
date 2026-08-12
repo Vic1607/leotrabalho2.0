@@ -1,0 +1,26 @@
+body {
+font-family: Arial, sans-serif;
+max-width: 500px;
+margin: 40px auto;
+background-color: #f4f4f4;
+padding: 20px;
+}
+h1 {
+color: #333;
+}
+form {
+display: flex;
+flex-direction: column;
+gap: 10px;
+margin-bottom: 20px;
+}
+button {
+background-color: #2e86de;
+color: white;
+padding: 8px;
+border: none;
+cursor: pointer;
+}
+#mensagem {
+font-weight: bold;
+}
